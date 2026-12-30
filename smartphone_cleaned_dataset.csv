@@ -1,0 +1,178 @@
+Product_Name,Brand,Price,Rating,Reviews,Discount,RAM,Storage,Battery,Camera,Price_Segment,RAM_Group,Price_per_GB,Discount_Amount
+"Apple iPhone 17 (Lavender, 256 GB)",Apple,89100,4.6,3717,10,,256,,48,Flagship,,348.05,9900.0
+"realme P4x 5G (Matte Silver, 128 GB)",Realme,25999,4.3,1011,40,8,128,7000,50,Mid-Range,Medium (5-8GB),203.12,17333.0
+"Samsung Galaxy F07 (Green, 64 GB)",Samsung,11999,4.2,915,29,4,64,5000,50,Budget,Low (<=4GB),187.48,4901.0
+"Ai+ Pulse 2 (Green, 128 GB)",Ai+,12999,3.7,1277,18,6,128,6000,50,Budget,Medium (5-8GB),101.55,2853.0
+"vivo T5 Lite 44W 5G (Twilight Shadow, 64 GB)",Vivo,17999,4.3,680,41,4,64,6500,50,Mid-Range,Low (<=4GB),281.23,12508.0
+"Apple iPhone 17 (Mist Blue, 256 GB)",Apple,89100,4.6,3717,10,,256,,48,Flagship,,348.05,9900.0
+"realme P4 Lite 5G (Mosaic Green, 128 GB)",Realme,16121,4.2,1398,51,4,128,7000,13,Mid-Range,Low (<=4GB),125.95,16779.0
+"Ai+ Nova 2 Neo 5G (Blue, 64 GB)",Ai+,11999,4.2,701,33,4,64,6000,48,Budget,Low (<=4GB),187.48,5910.0
+"vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",Vivo,22999,4.3,779,40,6,128,6500,50,Mid-Range,Medium (5-8GB),179.68,15333.0
+"vivo T5x 5G (Cosmic Green, 128 GB)",Vivo,26999,4.4,2823,41,6,128,7200,50,Mid-Range,Medium (5-8GB),210.93,18762.0
+"Ai+ Nova 2 Neo 5G (Black, 64 GB)",Ai+,11999,4.2,701,33,4,64,6000,48,Budget,Low (<=4GB),187.48,5910.0
+"Samsung Galaxy S25 Ultra 5G (Titanium Black, 256 GB)",Samsung,94999,4.6,688,26,12,256,5000,200,Flagship,High (>8GB),371.09,33378.0
+"Ai+ Pulse 2 (Blue, 64 GB)",Ai+,10999,4.1,1357,0,4,64,6000,50,Budget,Low (<=4GB),171.86,0.0
+"realme P4 Lite 5G (Mosaic Blue, 128 GB)",Realme,16121,4.2,1398,51,4,128,7000,13,Mid-Range,Low (<=4GB),125.95,16779.0
+"vivo T5 Lite 44W 5G (Wave Blue, 64 GB)",Vivo,17999,4.3,680,41,4,64,6500,50,Mid-Range,Low (<=4GB),281.23,12508.0
+"OnePlus N6X (Burgundy Red, 128 GB)",Oneplus,20499,4.2,76,29,4,128,7000,13,Mid-Range,Low (<=4GB),160.15,8373.0
+"Nothing Phone (4b) (Black, 128 GB)",Nothing,27999,4.4,616,44,6,128,6000,50,Mid-Range,Medium (5-8GB),218.74,21999.0
+"Nothing Phone (4b) (White, 128 GB)",Nothing,27999,4.4,616,44,6,128,6000,50,Mid-Range,Medium (5-8GB),218.74,21999.0
+"OnePlus Nord CE6 Lite (Hyper Black, 256 GB)",Oneplus,35620,4.3,178,3,8,256,7000,50,Premium,Medium (5-8GB),139.14,1102.0
+"realme P4 Lite (Sea Blue, 64 GB)",Realme,11299,3.9,529,54,4,64,6300,13,Budget,Low (<=4GB),176.55,13264.0
+"vivo T5 Lite 44W 5G (Wave Blue, 64 GB)",Vivo,17999,4.3,682,41,4,64,6500,50,Mid-Range,Low (<=4GB),281.23,12508.0
+"Samsung Galaxy M17e (Vibe Violet, 128 GB)",Samsung,16499,4.0,195,28,4,128,6000,50,Mid-Range,Low (<=4GB),128.9,6416.0
+"Ai+ Nova 2 Neo 5G (Black, 64 GB)",Ai+,11999,4.2,703,33,4,64,6000,48,Budget,Low (<=4GB),187.48,5910.0
+"Samsung Galaxy F70 5G (Vivid Violet, 128 GB)",Samsung,19999,4.1,88,33,4,128,5000,50,Mid-Range,Low (<=4GB),156.24,9850.0
+"HMD Vibe2 5G (Cosmic Lavender, 128 GB)",Hmd,13775,4.4,1844,31,4,128,6000,50,Budget,Low (<=4GB),107.62,6189.0
+"vivo T5 Lite 44W 5G (Twilight Shadow, 128 GB)",Vivo,22999,4.3,782,40,6,128,6500,50,Mid-Range,Medium (5-8GB),179.68,15333.0
+"Ai+ Pulse 2 FE (Green, 64 GB)",Ai+,8499,4.2,244,50,4,64,5000,50,Budget,Low (<=4GB),132.8,8499.0
+"Samsung Galaxy F07 (Green, 64 GB)",Samsung,11999,4.2,915,0,4,64,5000,50,Budget,Low (<=4GB),187.48,0.0
+"Ai+ Pulse 2 (Purple, 64 GB)",Ai+,10999,4.1,1357,0,4,64,6000,50,Budget,Low (<=4GB),171.86,0.0
+"vivo T5 Lite 44W 5G (Wave Blue, 256 GB)",Vivo,26999,4.3,782,36,6,256,6500,50,Mid-Range,Medium (5-8GB),105.46,15187.0
+"BOLTT EVO (Arctic White, 64 GB)",Boltt,9999,4.0,2095,44,4,64,6000,50,Budget,Low (<=4GB),156.23,7856.0
+"Ai+ Nova 2 Pro 5G (Blue, 128 GB)",Ai+,13999,4.1,520,36,6,128,6000,48,Budget,Medium (5-8GB),109.37,7874.0
+"LAVA Bold N4 Lite (Ghost Silver, 32 GB)",Lava,8299,4.0,64,17,3,32,5000,8,Budget,Low (<=4GB),259.34,1700.0
+"vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",Vivo,20499,4.3,682,39,4,128,6500,50,Mid-Range,Low (<=4GB),160.15,13106.0
+"realme P4 Lite (Beach Gold, 64 GB)",Realme,11299,3.9,529,54,4,64,6300,13,Budget,Low (<=4GB),176.55,13264.0
+"Ai+ Nova 2 5G (Purple, 64 GB)",Ai+,13999,4.2,725,0,4,64,6000,50,Budget,Low (<=4GB),218.73,0.0
+"realme P4 Power 5G Charger in the Box (TransOrange, 128 GB)",Realme,31999,4.4,1682,37,8,128,10001,50,Premium,Medium (5-8GB),249.99,18793.0
+"Ai+ Pulse 2 (Blue, 128 GB)",Ai+,11499,4.1,1357,25,4,128,6000,50,Budget,Low (<=4GB),89.84,3833.0
+"Samsung Galaxy M17 5G (Sapphire Black, 128 GB)",Samsung,18999,4.1,726,32,4,128,5000,50,Mid-Range,Low (<=4GB),148.43,8941.0
+"realme P4 Lite 5G (Mosaic Green, 64 GB)",Realme,14621,4.2,1398,49,4,64,7000,13,Budget,Low (<=4GB),228.45,14048.0
+"Ai+ Nova 2 Neo 5G (Black, 128 GB)",Ai+,15999,4.2,701,15,4,128,6000,48,Mid-Range,Low (<=4GB),124.99,2823.0
+"Ai+ Pulse 2 (Green, 64 GB)",Ai+,10999,4.1,1357,0,4,64,6000,50,Budget,Low (<=4GB),171.86,0.0
+"realme Narzo 100 Lite 5G (Thunder Black, 128 GB)",Realme,17498,4.2,141,37,4,128,7000,13,Mid-Range,Low (<=4GB),136.7,10277.0
+"Ai+ Pulse 2 FE (Black, 64 GB)",Ai+,8499,4.2,244,50,4,64,5000,50,Budget,Low (<=4GB),132.8,8499.0
+"BOLTT EVO (Sky Blue, 64 GB)",Boltt,9999,4.0,2095,44,4,64,6000,50,Budget,Low (<=4GB),156.23,7856.0
+"realme P4R 5G (Silver Glare, 128 GB)",Realme,24499,4.3,665,38,6,128,8000,50,Mid-Range,Medium (5-8GB),191.4,15016.0
+"Samsung Galaxy A06 (Black, 64 GB)",Samsung,12998,4.0,68,0,4,64,5000,50,Budget,Low (<=4GB),203.09,0.0
+"Infinix HOT 60i 5G (Plum Red, 128 GB)",Infinix,14999,4.2,303,40,4,128,6000,50,Budget,Low (<=4GB),117.18,9999.0
+"Ai+ Nova 2 5G (Blue, 64 GB)",Ai+,13999,4.2,723,0,4,64,6000,50,Budget,Low (<=4GB),218.73,0.0
+"Samsung M47 5G (Rogue Red, 128 GB)",Samsung,29600,4.1,43,19,6,128,6000,50,Mid-Range,Medium (5-8GB),231.25,6943.0
+"POCO M8 Power 5G (Blaze Orange, 128 GB)",Poco,22999,4.3,1075,58,6,128,8000,50,Mid-Range,Medium (5-8GB),179.68,31761.0
+"realme P4x 5G (Elegant Pink, 128 GB)",Realme,25999,4.3,1693,33,6,128,7000,50,Mid-Range,Medium (5-8GB),203.12,12805.0
+"Samsung M06 5G (Sage Green, 128 GB)",Samsung,16189,4.1,512,14,4,128,5000,50,Mid-Range,Low (<=4GB),126.48,2635.0
+"Ai+ Nova 2 Neo 5G (Green, 128 GB)",Ai+,15999,4.2,701,15,4,128,6000,48,Mid-Range,Low (<=4GB),124.99,2823.0
+"REDMI Note 15 SE 5G Snapdragon (Crimson Reserve, 128 GB)",Redmi,27999,4.3,501,22,8,128,5800,50,Mid-Range,Medium (5-8GB),218.74,7897.0
+"Mivi One 5G (Burgundy, 128 GB)",Mivi,14999,4.1,602,31,4,128,6000,50,Budget,Low (<=4GB),117.18,6739.0
+"Ai+ Pulse 2 FE (Blue, 64 GB)",Ai+,8499,4.2,244,50,4,64,5000,50,Budget,Low (<=4GB),132.8,8499.0
+"Ai+ Pulse 1 (Blue, 64 GB)",Ai+,9999,4.2,3832,9,4,64,5000,50,Budget,Low (<=4GB),156.23,989.0
+"Samsung Galaxy S25 FE 5G (Jetblack, 128 GB)",Samsung,49999,4.5,2159,44,8,128,4900,50,Premium,Medium (5-8GB),390.62,39285.0
+"LAVA Virat V1 Pro 5G (Sikkim Midnight, 128 GB)",Lava,14999,4.0,651,31,6,128,6000,50,Budget,Medium (5-8GB),117.18,6739.0
+"Samsung Galaxy F70 5G (Vivid Violet, 128 GB)",Samsung,22999,4.2,82,28,6,128,5000,50,Mid-Range,Medium (5-8GB),179.68,8944.0
+"Samsung Galaxy S25 FE 5G (Navy, 256 GB)",Samsung,55999,4.5,2159,44,8,256,4900,50,Premium,Medium (5-8GB),218.75,43999.0
+"POCO X8 5G (Frost White, 256 GB)",Poco,33999,4.3,64,54,8,256,9000,50,Premium,Medium (5-8GB),132.81,39912.0
+"BOLTT EVO (Midnight Black, 64 GB)",Boltt,9999,4.0,2095,44,4,64,6000,50,Budget,Low (<=4GB),156.23,7856.0
+"realme Narzo 80 Lite (Beach Gold, 64 GB)",Realme,12834,4.1,264,24,4,64,6300,32,Budget,Low (<=4GB),200.53,4053.0
+"REDMI A7 Pro 5G (Mist Blue, 64 GB)",Redmi,14914,3.9,718,44,4,64,6300,32,Budget,Low (<=4GB),233.03,11718.0
+"Nothing Phone (4b) (White, 128 GB)",Nothing,32999,4.3,244,40,8,128,6000,50,Premium,Medium (5-8GB),257.8,21999.0
+"REDMI A7 Pro 5G (Black, 64 GB)",Redmi,14749,3.9,718,7,4,64,6300,32,Budget,Low (<=4GB),230.45,1110.0
+"REDMI Note-14 Pro+ 5G (Spectre Blue, 256 GB)",Redmi,29764,4.3,221,14,8,256,6200,50,Mid-Range,Medium (5-8GB),116.27,4845.0
+"MOTOROLA g06 power (Pantone tapestry, 64 GB)",Motorola,15999,4.1,2099,20,4,64,7000,50,Mid-Range,Low (<=4GB),249.98,4000.0
+"POCO M8 Power 5G (Blaze Orange, 128 GB)",Poco,25999,4.3,299,56,8,128,8000,50,Mid-Range,Medium (5-8GB),203.12,33090.0
+"Ai+ Nova 2 Neo 5G (Red, 128 GB)",Ai+,15999,4.2,701,15,4,128,6000,48,Mid-Range,Low (<=4GB),124.99,2823.0
+"LAVA Virat V1 5G (Sonar Gold, 64 GB)",Lava,13499,4.1,695,15,4,64,6000,13,Budget,Low (<=4GB),210.92,2382.0
+"realme Narzo 80 Lite (Obsidian Black, 64 GB)",Realme,13020,4.1,264,23,4,64,6300,32,Budget,Low (<=4GB),203.44,3889.0
+"realme Narzo 100 Lite 5G (Frost Silver, 128 GB)",Realme,17589,4.2,141,37,4,128,7000,13,Mid-Range,Low (<=4GB),137.41,10330.0
+"POCO X8 5G (Black, 128 GB)",Poco,27999,4.2,312,56,6,128,9000,50,Mid-Range,Medium (5-8GB),218.74,35635.0
+"Ai+ Nova 2 Neo 5G (Blue, 128 GB)",Ai+,16999,4.1,281,15,6,128,6000,48,Mid-Range,Medium (5-8GB),132.8,3000.0
+"realme P4 Power 5G Charger in the Box (TransSilver, 256 GB)",Realme,34999,4.4,1682,37,8,256,10001,50,Premium,Medium (5-8GB),136.71,20555.0
+"IQOO Z11xa 5G (Titan Black, 128 GB)",Iqoo,26457,4.4,47,35,8,128,7200,50,Mid-Range,Medium (5-8GB),206.7,14246.0
+"POCO C85x 5G (Emerald Green, 64 GB)",Poco,15999,4.0,1180,23,4,64,6300,32,Mid-Range,Low (<=4GB),249.98,4779.0
+"Ai+ Nova 2 Neo 5G (Blue, 128 GB)",Ai+,15999,4.2,701,15,4,128,6000,48,Mid-Range,Low (<=4GB),124.99,2823.0
+"realme P4 Lite 5G (Mosaic Green, 128 GB)",Realme,20621,4.2,269,44,6,128,7000,13,Mid-Range,Medium (5-8GB),161.1,16202.0
+"realme Narzo 100 Lite 5G (Frost Silver, 64 GB)",Realme,16211,4.2,141,35,4,64,7000,13,Mid-Range,Low (<=4GB),253.3,8729.0
+"Ai+ Nova 2 Neo 5G (Black, 128 GB)",Ai+,16999,4.1,281,15,6,128,6000,48,Mid-Range,Medium (5-8GB),132.8,3000.0
+"OnePlus N6 5G (Midnight Green, 128 GB)",Oneplus,23999,4.2,203,22,4,128,8000,50,Mid-Range,Low (<=4GB),187.49,6769.0
+"Samsung M06 5G (Blazing Black, 128 GB)",Samsung,15790,4.1,512,7,4,128,5000,50,Mid-Range,Low (<=4GB),123.36,1188.0
+"LAVA Virat Curve 5G (Makrana Ivory, 128 GB)",Lava,22999,4.3,1039,23,6,128,6000,50,Mid-Range,Medium (5-8GB),179.68,6870.0
+"OnePlus N6 5G (Midnight Green, 128 GB)",Oneplus,26648,4.3,202,21,6,128,8000,50,Mid-Range,Medium (5-8GB),208.19,7084.0
+"Samsung Galaxy M06 5G (Blazing Black, 64 GB)",Samsung,14769,4.1,171,1,4,64,5000,50,Budget,Low (<=4GB),230.77,149.0
+"vivo T5x 5G (Fusion Red, 128 GB)",Vivo,29999,4.4,2723,3,8,128,7200,50,Mid-Range,Medium (5-8GB),234.37,928.0
+"REDMI A7 Pro 5G (Black, 128 GB)",Redmi,15896,3.9,718,43,4,128,6300,32,Mid-Range,Low (<=4GB),124.19,11992.0
+"Ai+ Nova 2 Power 5G (Golden Blue Fusion, 128 GB)",Ai+,18999,4.1,575,36,8,128,7000,48,Mid-Range,Medium (5-8GB),148.43,10687.0
+"MOTOROLA g57 power 5G Snapdragon (Pantone Fluidity, 128 GB)",Motorola,21999,4.4,4883,0,8,128,7000,50,Mid-Range,Medium (5-8GB),171.87,0.0
+"realme Narzo 100 Lite 5G (Thunder Black, 64 GB)",Realme,16160,4.2,141,35,4,64,7000,13,Mid-Range,Low (<=4GB),252.5,8702.0
+"realme P4 Power 5G Charger in the Box (TransSilver, 128 GB)",Realme,31999,4.4,1682,37,8,128,10001,50,Premium,Medium (5-8GB),249.99,18793.0
+"Samsung Galaxy F70 5G (Bold Black, 128 GB)",Samsung,19999,4.1,88,33,4,128,5000,50,Mid-Range,Low (<=4GB),156.24,9850.0
+"POCO M8x 5G (Leather Green, 128 GB)",Poco,21999,3.9,224,56,6,128,7900,50,Mid-Range,Medium (5-8GB),171.87,27999.0
+"Samsung Galaxy S25 Ultra 5G (Titanium Black, 256 GB)",Samsung,88955,4.6,689,31,12,256,5000,200,Flagship,High (>8GB),347.48,39965.0
+"Ai+ Nova 2 Pro 5G (Black, 128 GB)",Ai+,23999,4.2,274,0,8,128,6000,48,Mid-Range,Medium (5-8GB),187.49,0.0
+"HMD VIBE2 5G (Nordic Blue, 128 GB)",Hmd,14392,4.4,1341,42,6,128,6000,50,Budget,Medium (5-8GB),112.44,10422.0
+"POCO X8 5G (Fiery Orange, 256 GB)",Poco,33999,4.3,64,54,8,256,9000,50,Premium,Medium (5-8GB),132.81,39912.0
+"REDMI Note 15 SE 5G Snapdragon (Crimson Reserve, 128 GB)",Redmi,25999,4.3,872,25,6,128,5800,50,Mid-Range,Medium (5-8GB),203.12,8666.0
+"Ai+ Nova 2 Neo 5G (Red, 128 GB)",Ai+,16999,4.1,281,15,6,128,6000,48,Mid-Range,Medium (5-8GB),132.8,3000.0
+"Nothing Phone (4a) (Black, 128 GB)",Nothing,33999,4.4,466,32,6,128,5400,50,Premium,Medium (5-8GB),265.62,16000.0
+"Samsung M06 5G (Sage Green, 128 GB)",Samsung,18499,4.1,198,2,6,128,5000,50,Mid-Range,Medium (5-8GB),144.52,378.0
+"realme P4 Lite 5G (Mosaic Blue, 128 GB)",Realme,20621,4.2,269,44,6,128,7000,13,Mid-Range,Medium (5-8GB),161.1,16202.0
+"Nothing Phone (4a) (White, 128 GB)",Nothing,33999,4.4,466,32,6,128,5400,50,Premium,Medium (5-8GB),265.62,16000.0
+"BOLTT ACE 5G (Lavender Bloom, 64 GB)",Boltt,13999,4.1,1021,44,4,64,6000,64,Budget,Low (<=4GB),218.73,10999.0
+"POCO M8 Power 5G (Black, 128 GB)",Poco,22999,4.3,1075,58,6,128,8000,50,Mid-Range,Medium (5-8GB),179.68,31761.0
+"Nothing Phone (4b) (White, 256 GB)",Nothing,40999,4.3,244,31,8,256,6000,50,Premium,Medium (5-8GB),160.15,18420.0
+"Google Pixel 10 (Indigo, 256 GB)",Google,66000,4.5,415,17,12,256,4970,48,Flagship,High (>8GB),257.81,13518.0
+"REDMI 15C 5G (Dusk Purple, 128 GB)",Redmi,20182,4.2,86,18,6,128,6000,50,Mid-Range,Medium (5-8GB),157.67,4430.0
+"OPPO K14 Plus 5G (Star White, 256 GB)",Oppo,40999,4.5,976,41,8,256,8000,50,Premium,Medium (5-8GB),160.15,28491.0
+"OPPO K14 Plus 5G (Star White, 128 GB)",Oppo,36999,4.5,976,43,8,128,8000,50,Premium,Medium (5-8GB),289.05,27912.0
+"OPPO K14 Plus 5G (Solar Orange, 128 GB)",Oppo,36999,4.5,976,43,8,128,8000,50,Premium,Medium (5-8GB),289.05,27912.0
+"REDMI 15C 5G (Midnight Black, 128 GB)",Redmi,19990,4.2,86,37,6,128,6000,50,Mid-Range,Medium (5-8GB),156.17,11740.0
+"REDMI 15C 5G (Moonlight Blue, 128 GB)",Redmi,19990,4.2,86,37,6,128,6000,50,Mid-Range,Medium (5-8GB),156.17,11740.0
+"vivo T5 5G (Silver Green, 256 GB)",Vivo,44999,4.5,156,27,8,256,7050,50,Premium,Medium (5-8GB),175.78,16643.0
+"vivo T5 5G (Silver Green, 128 GB)",Vivo,39999,4.5,156,28,8,128,7050,50,Premium,Medium (5-8GB),312.49,15555.0
+"Mivi One 5G (Burgundy, 128 GB)",Mivi,16999,4.0,836,34,8,128,6000,50,Mid-Range,Medium (5-8GB),132.8,8757.0
+"Ai+ Nova 2 Ultra 5G (Red, 128 GB)",Ai+,22999,4.2,640,28,8,128,6000,50,Mid-Range,Medium (5-8GB),179.68,8944.0
+"Ai+ Nova 2 5G (Blue, 128 GB)",Ai+,14999,4.0,744,0,6,128,6000,50,Budget,Medium (5-8GB),117.18,0.0
+"Google Pixel 11 (Obsidian, 256 GB)",Google,89999,4.5,500,0,12,256,4985,48,Flagship,High (>8GB),351.56,0.0
+"OnePlus Nord CE6 Lite (Vivid Mint, 128 GB)",Oneplus,28094,4.3,178,17,8,128,7000,8,Mid-Range,Medium (5-8GB),219.48,5754.0
+"POCO X8 5G (Fiery Orange, 128 GB)",Poco,27999,4.2,312,56,6,128,9000,50,Mid-Range,Medium (5-8GB),218.74,35635.0
+"OPPO K14 Plus 5G (Star White, 128 GB)",Oppo,32999,4.4,851,46,6,128,8000,50,Premium,Medium (5-8GB),257.8,28110.0
+"OPPO K14 Plus 5G (Solar Orange, 128 GB)",Oppo,32999,4.4,851,46,6,128,8000,50,Premium,Medium (5-8GB),257.8,28110.0
+"realme Narzo 100 Lite 5G (Frost Silver, 64 GB)",Realme,15050,4.2,141,39,4,64,7000,13,Mid-Range,Low (<=4GB),235.16,9622.0
+"vivo T5 5G (Royal Bronze, 256 GB)",Vivo,44999,4.5,156,27,8,256,7050,50,Premium,Medium (5-8GB),175.78,16643.0
+"Samsung Galaxy M17 5G (Moonlight Silver, 128 GB)",Samsung,18325,4.1,725,8,4,128,5000,50,Mid-Range,Low (<=4GB),143.16,1593.0
+"OnePlus Nord CE6 Lite (Hyper Black, 256 GB)",Oneplus,35618,4.3,178,3,8,256,7000,50,Premium,Medium (5-8GB),139.13,1102.0
+"Ai+ Nova 2 Ultra 5G (Purple, 128 GB)",Ai+,20999,4.2,922,30,6,128,6000,50,Mid-Range,Medium (5-8GB),164.05,9000.0
+"vivo T5 5G (Royal Bronze, 256 GB)",Vivo,49999,4.5,13,28,12,256,7050,50,Premium,High (>8GB),195.31,19444.0
+"vivo T5 5G (Silver Green, 256 GB)",Vivo,49999,4.5,13,28,12,256,7050,50,Premium,High (>8GB),195.31,19444.0
+"REDMI 15C 5G (Midnight Black, 128 GB)",Redmi,22480,4.3,56,33,8,128,6000,50,Mid-Range,Medium (5-8GB),175.62,11072.0
+"realme P4x 5G (Elegant Pink, 128 GB)",Realme,25999,4.3,1011,40,8,128,7000,50,Mid-Range,Medium (5-8GB),203.12,17333.0
+"realme P4x 5G (Lake Green, 128 GB)",Realme,25999,4.3,1011,40,8,128,7000,50,Mid-Range,Medium (5-8GB),203.12,17333.0
+"Apple iPhone 17 (Sage, 256 GB)",Apple,89100,4.6,3717,10,,256,,48,Flagship,,348.05,9900.0
+"REDMI A7 Pro 5G (Sunset Orange, 64 GB)",Redmi,14750,3.9,718,7,4,64,6300,32,Budget,Low (<=4GB),230.47,1110.0
+"Ai+ Nova 2 Pro 5G (Red, 128 GB)",Ai+,13999,4.1,520,36,6,128,6000,48,Budget,Medium (5-8GB),109.37,7874.0
+"Ai+ Nova 2 Ultra 5G (Black, 128 GB)",Ai+,20999,4.2,922,30,6,128,6000,50,Mid-Range,Medium (5-8GB),164.05,9000.0
+"Samsung Galaxy M17 5G (Moonlight Silver, 128 GB)",Samsung,21602,4.3,227,27,6,128,5000,50,Mid-Range,Medium (5-8GB),168.77,7990.0
+"MOTOROLA Edge 70 Fusion (Pantone BLUE SURF, 512 GB)",Motorola,41999,4.3,2061,35,12,512,7000,50,Premium,High (>8GB),82.03,22615.0
+"OPPO K14 Plus 5G (Solar Orange, 256 GB)",Oppo,40999,4.5,976,41,8,256,8000,50,Premium,Medium (5-8GB),160.15,28491.0
+"Infinix HOT 60i 5G (Plum Red, 128 GB)",Infinix,14999,4.2,304,40,4,128,6000,50,Budget,Low (<=4GB),117.18,9999.0
+"Samsung Galaxy M17e (Vibe Violet, 128 GB)",Samsung,16998,4.0,195,26,4,128,6000,50,Mid-Range,Low (<=4GB),132.8,5972.0
+"Samsung Galaxy M17 5G (Sapphire Black, 128 GB)",Samsung,21720,4.3,227,27,6,128,5000,50,Mid-Range,Medium (5-8GB),169.69,8033.0
+"REDMI 15C 5G (Moonlight Blue, 128 GB)",Redmi,22449,4.3,56,33,8,128,6000,50,Mid-Range,Medium (5-8GB),175.38,11057.0
+"LAVA Bold N2 Lite (Nilgiri Blue, 64 GB)",Lava,9299,4.0,99,19,3,64,5000,13,Budget,Low (<=4GB),145.3,2181.0
+"OnePlus N6X (Burgundy Red, 128 GB)",Oneplus,19477,4.2,76,32,4,128,7000,13,Mid-Range,Low (<=4GB),152.16,9166.0
+"OnePlus N6X (Ice Blue, 64 GB)",Oneplus,18388,4.2,76,31,4,64,7000,13,Mid-Range,Low (<=4GB),287.31,8261.0
+"OnePlus N6X (Burgundy Red, 64 GB)",Oneplus,18667,4.2,76,30,4,64,7000,13,Mid-Range,Low (<=4GB),291.67,8000.0
+"Ai+ Nova 2 Neo 5G (Green, 128 GB)",Ai+,16999,4.1,281,15,6,128,6000,48,Mid-Range,Medium (5-8GB),132.8,3000.0
+"POCO X8 Power 5G (Yellow, 128 GB)",Poco,34999,4.3,372,56,8,128,10000,50,Premium,Medium (5-8GB),273.43,44544.0
+"LAVA Bold N2 lite (KOLAR GOLD, 64 GB)",Lava,9690,4.0,99,15,3,64,5000,13,Budget,Low (<=4GB),151.41,1710.0
+"LAVA Bold N2 Lite (Kolar Gold, 64 GB)",Lava,9299,4.0,99,19,3,64,5000,13,Budget,Low (<=4GB),145.3,2181.0
+"OnePlus N6X (Ice Blue, 64 GB)",Oneplus,18344,4.2,76,32,4,64,7000,13,Mid-Range,Low (<=4GB),286.62,8632.0
+"Samsung Galaxy S25 FE 5G (Navy, 128 GB)",Samsung,49999,4.5,2159,44,8,128,4900,50,Premium,Medium (5-8GB),390.62,39285.0
+"LAVA Virat V1 5G (Arya Blue, 64 GB)",Lava,13499,4.1,695,15,4,64,6000,13,Budget,Low (<=4GB),210.92,2382.0
+"Mivi One 5G (Green, 128 GB)",Mivi,16999,4.0,836,34,8,128,6000,50,Mid-Range,Medium (5-8GB),132.8,8757.0
+"OnePlus Nord 6 (Pitch Black, 256 GB)",Oneplus,47969,4.5,387,9,8,256,9000,50,Premium,Medium (5-8GB),187.38,4744.0
+"Samsung Galaxy A36 5G (Dark Blue, 128 GB)",Samsung,29999,4.4,2823,24,8,128,5000,50,Mid-Range,Medium (5-8GB),234.37,9473.0
+"Samsung Galaxy F70 Pro 5G (Alpha Black, 128 GB)",Samsung,41999,4.3,316,16,8,128,6000,50,Premium,Medium (5-8GB),328.12,8000.0
+"REDMI A7 Pro 5G (Mist Blue, 128 GB)",Redmi,15956,3.9,718,43,4,128,6300,32,Mid-Range,Low (<=4GB),124.66,12037.0
+"Mivi One 5G (Burgundy, 128 GB)",Mivi,15999,4.0,710,33,6,128,6000,50,Mid-Range,Medium (5-8GB),124.99,7880.0
+"OnePlus Nord 6 (Fresh Mint, 256 GB)",Oneplus,47900,4.5,387,9,8,256,9000,50,Premium,Medium (5-8GB),187.11,4737.0
+"OnePlus Nord 6 (Quick Silver, 256 GB)",Oneplus,47892,4.5,387,9,8,256,9000,50,Premium,Medium (5-8GB),187.08,4737.0
+"Apple iPhone 17 Pro (Silver, 512 GB)",Apple,150900,4.7,521,2,,512,,48,Flagship,,294.73,3080.0
+"IQOO Z11xa 5G (Prismatic Green, 128 GB)",Iqoo,40999,4.4,47,0,8,128,7200,50,Premium,Medium (5-8GB),320.3,0.0
+"OnePlus Nord 6 (Fresh Mint, 256 GB)",Oneplus,57575,4.5,42,0,12,256,9000,50,Premium,High (>8GB),224.9,0.0
+"Ai+ Nova 2 Ultra 5G (Green, 128 GB)",Ai+,20999,4.2,922,30,6,128,6000,50,Mid-Range,Medium (5-8GB),164.05,9000.0
+"REDMI A7 Pro 5G (Sunset Orange, 128 GB)",Redmi,15952,3.9,718,43,4,128,6300,32,Mid-Range,Low (<=4GB),124.62,12034.0
+"IQOO Z11 lite 5G (Solar Flame, 64 GB)",Iqoo,16788,4.1,60,45,4,64,6500,50,Mid-Range,Low (<=4GB),262.31,13736.0
+"Samsung Galaxy A06 (Black, 64 GB)",Samsung,12765,4.0,68,1,4,64,5000,50,Budget,Low (<=4GB),199.45,129.0
+"OnePlus Nord 6 (Quick Silver, 256 GB)",Oneplus,48999,4.5,387,7,8,256,9000,50,Premium,Medium (5-8GB),191.4,3688.0
+"Google Pixel 11 (Obsidian, 512 GB)",Google,94999,4.5,500,9,12,512,4985,48,Flagship,High (>8GB),185.54,9396.0
+"Nokia 2660 Flip 4G Dual SIM keypad Phone, Dual Screen, inbuilt MP3 Player",Nokia,5359,4.2,199,9,46875,125,1450,3,Budget,High (>8GB),42.87,530.0
